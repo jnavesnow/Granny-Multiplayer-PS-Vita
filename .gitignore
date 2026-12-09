@@ -1,0 +1,17 @@
+# Unity generated
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Bb]uilds/
+*.csproj
+*.sln
+.vs/
+*.vpk
+*.log
+
+/Tools/sessions/
+
+
+Assets/StreamingAssets/appid.txt
+Assets/StreamingAssets/appid.txt.meta
